@@ -50,4 +50,46 @@ console.log("Age: ", age);
 console.log("Price: ", price);
 console.log("Big Number: ", big); */
 
-// 2. String Type: 
+// 2. String Type: i) Single quote (''), Double quote (""), Backtick (``)
+/* 
+let firstName: string = "Pankaj";
+let lastName: string = "Kulsange";
+let greeting: string = `Hello ${firstName} ${lastName}`;
+console.log(greeting); */
+
+// 3. Boolean Type: i) true ii) false
+/* 
+let isStudent: boolean = false;
+let isEmployee: boolean = true;
+console.log(`Pankja is student ${isStudent}, is employee ${isEmployee}`); */
+
+// 4. Null & Undefined: Special types for absence of value
+
+// let emptyValue: null = null;
+// let notAssigned: undefined = undefined;
+// console.log(emptyValue, notAssigned);
+
+// 5. Any type:
+
+// let value: any = "Welcome";
+// console.log(typeof value);
+// value = 100;
+// console.log(typeof value);
+// value = true;
+// console.log(typeof value);
+
+// 6. Union type: combine multiple types ( | ) number or string or boolean
+/* let id: number | string | boolean = 90;
+console.log(typeof id);
+id = "AB123";
+console.log(typeof id); */
+
+// 7. Void type: for function don't return anything
+/* function sum(): void {
+  console.log(10 + 20);
+}
+function sub(): number {
+  return 20 - 10;
+}
+sum();
+console.log(sub()); */
